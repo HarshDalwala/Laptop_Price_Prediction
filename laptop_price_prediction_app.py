@@ -44,7 +44,7 @@ st.caption("Explore laptop data, train regression models, and predict laptop pri
 # Data Collection
 # ---------------------------------------------------------
 base_folder = Path(
-    r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 1 - Regression Problem - Laptop\Laptop_Price_Prediction.csv"
+    r"Laptop_Price_Prediction.csv"
 )
 
 # If the full path is unavailable, check the Python file's folder.
